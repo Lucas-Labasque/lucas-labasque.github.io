@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zippy : le puzzle de logique où tu relies les nombres</title>
+<meta name="description" content="Relie les nombres dans l’ordre et remplis toute la grille d’un seul trait. Joue à la grille du jour gratuitement dans ton navigateur, puis aux 1000 niveaux sur iPhone.">
+<meta name="apple-itunes-app" content="app-id=6759468566">
+<link rel="canonical" href="https://lucas-labasque.github.io/Zippy/">
+<link rel="alternate" hreflang="fr" href="https://lucas-labasque.github.io/Zippy/">
+<link rel="alternate" hreflang="en" href="https://lucas-labasque.github.io/Zippy/en.html">
+<link rel="alternate" hreflang="x-default" href="https://lucas-labasque.github.io/Zippy/">
+<link rel="icon" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<meta name="theme-color" content="#0A72D1">
+<meta property="og:site_name" content="Zippy">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Zippy : le puzzle de logique où tu relies les nombres">
+<meta property="og:description" content="Relie les nombres dans l’ordre et remplis toute la grille d’un seul trait. Joue à la grille du jour gratuitement dans ton navigateur, puis aux 1000 niveaux sur iPhone.">
+<meta property="og:image" content="https://lucas-labasque.github.io/Zippy/images/partage-fr.png">
+<meta property="og:url" content="https://lucas-labasque.github.io/Zippy/">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "@id": "https://lucas-labasque.github.io/Zippy/#game",
+  "name": "Zippy",
+  "description": "Relie les nombres dans l’ordre et remplis toute la grille d’un seul trait. Joue à la grille du jour gratuitement dans ton navigateur, puis aux 1000 niveaux sur iPhone.",
+  "url": "https://lucas-labasque.github.io/Zippy/",
+  "image": "https://lucas-labasque.github.io/Zippy/icone.png",
+  "genre": [
+    "Puzzle"
+  ],
+  "gamePlatform": [
+    "iOS"
+  ],
+  "operatingSystem": "iOS",
+  "applicationCategory": "GameApplication",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  },
+  "sameAs": [
+    "https://apps.apple.com/app/id6759468566"
+  ],
+  "author": {
+    "@type": "Person",
+    "@id": "https://lucas-labasque.github.io/#person",
+    "name": "Lucas Labasque",
+    "url": "https://lucas-labasque.github.io/"
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fiche.css">
+<style>:root { --bg: #0A72D1; --ink: #FFFFFF; --titre: #FFFFFF; --ombre: #073F73; --fond: #EAF3FC; --fonce: #0A5CA8; --accent: #2398FF; }</style>
+<link rel="stylesheet" href="jeu.css">
+</head>
+<body>
+<nav class="barre" aria-label="Navigation du site">
+  <a class="moi-lien" href="../"><img src="../avatar-petit.webp" alt="" width="36" height="36"><span>Lucas Labasque</span></a>
+  <a class="langue" href="en.html" hreflang="en">English</a>
+</nav>
+<header class="fiche">
+  <div class="fiche-in">
+    <div class="texte">
+      <h1><span class="nom" translate="no">Zippy</span> <span class="sous">Un seul trait. Toute la grille.</span></h1>
+      <p>Relie les nombres dans l’ordre et passe par toutes les cases. Facile à comprendre, difficile à lâcher.</p>
+      <div class="boutons"><a class="badge" href="https://apps.apple.com/app/id6759468566"><img src="../badges/app-store-fr.svg" alt="Télécharger Zippy dans l'App Store" width="127" height="40"></a></div>
+    </div>
+    <img class="sticker" src="icone-480.webp" alt="Icône de Zippy" width="232" height="232">
+  </div>
+</header>
+<main>
+  <section class="jeu" id="jeu" data-number="Grille n° {n}" data-won="Réussi en {t} !" data-empty="Presque ! Il reste des cases vides." data-last="Presque ! Il faut finir sur le dernier numéro." data-text="Zippy n° {n} réussi en {t}. À toi !" data-copied="Copié !" data-error="La grille n’a pas pu se charger. Recharge la page." data-board="Grille du jour">
+    <h2>La grille du jour</h2>
+    <p>La même pour tout le monde. Pars du 1 et glisse ton doigt.</p>
+    <div class="grille"><noscript>Active JavaScript pour jouer à la grille du jour.</noscript></div>
+    <p class="etat" role="status"></p>
+    <div class="actions">
+      <button type="button" class="effacer" disabled>Effacer</button>
+      <button type="button" class="partager" hidden>Partager</button>
+      <a class="suite" href="https://apps.apple.com/app/id6759468566" hidden>Jouer aux 1000 niveaux</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Dans l’app</h2>
+    <ul class="fonctions">
+      <li><strong>1000 niveaux</strong>, de plus en plus corsés</li>
+      <li><strong>Mode détente</strong> : des grilles à l’infini, de 4×4 à 10×10</li>
+      <li><strong>Mode sombre</strong>, pour jouer le soir</li>
+      <li><strong>Classement</strong> avec tes amis sur Game Center</li>
+      <li>Gratuit, jouable d’une seule main</li>
+    </ul>
+    <div class="boutons"><a class="badge" href="https://apps.apple.com/app/id6759468566"><img src="../badges/app-store-fr.svg" alt="Télécharger Zippy dans l'App Store" width="127" height="40"></a></div>
+  </section>
+
+  <section id="support">
+    <h2>Assistance</h2>
+    <h3>Comment jouer ?</h3>
+    <p>Pars du 1, relie les nombres dans l’ordre et passe une seule fois par chaque case. Tu dois finir sur le dernier nombre, avec une grille pleine.</p>
+    <h3>Je me suis trompé</h3>
+    <p>Reviens en arrière en repassant sur ton tracé, ou touche « Effacer » pour recommencer la grille.</p>
+    <h3>Comment retrouver mon achat Premium ?</h3>
+    <p>Ouvre Zippy Premium dans l’app, puis touche « Restaurer », avec le même compte Apple que lors de l’achat.</p>
+    <h3>Comment annuler mon abonnement ?</h3>
+    <p>Sur ton iPhone : Réglages, ton nom, Abonnements, Zippy.</p>
+    <h3>Ma progression a disparu</h3>
+    <p>Elle est enregistrée uniquement sur ton téléphone. Elle est effacée si tu supprimes l’app.</p>
+  </section>
+
+  <section class="contact">
+    <h2>Nous contacter</h2>
+    <p>Un bug, une question, une idée ?<br>
+    <a href="mailto:labasquelucas@gmail.com?subject=Zippy">labasquelucas@gmail.com</a><br>
+    Indique ton modèle de téléphone, ça aide beaucoup.</p>
+  </section>
+</main>
+<footer>
+  <a class="auteur" href="../" aria-label="Lucas Labasque : tous mes jeux et applis"><img src="../avatar-petit.webp" alt="" width="144" height="144" loading="lazy"></a>
+  Zippy – © 2026 Lucas Labasque · <a href="privacy.html">Politique de confidentialité</a> · <a href="../">Tous mes jeux</a>
+</footer>
+<script src="jeu.js" defer></script>
+</body>
+</html>
